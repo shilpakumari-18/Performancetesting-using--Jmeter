@@ -1,0 +1,34 @@
+{
+  "Get_Users_List" : {
+    "transaction" : "Get_Users_List",
+    "sampleCount" : 5,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 207.0,
+    "medianResTime" : 149.0,
+    "minResTime" : 136.0,
+    "maxResTime" : 453.0,
+    "pct1ResTime" : 453.0,
+    "pct2ResTime" : 453.0,
+    "pct3ResTime" : 453.0,
+    "throughput" : 0.616827041697508,
+    "receivedKBytesPerSec" : 4.3316438055144335,
+    "sentKBytesPerSec" : 0.6999541234887737
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 5,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 207.0,
+    "medianResTime" : 149.0,
+    "minResTime" : 136.0,
+    "maxResTime" : 453.0,
+    "pct1ResTime" : 453.0,
+    "pct2ResTime" : 453.0,
+    "pct3ResTime" : 453.0,
+    "throughput" : 0.616827041697508,
+    "receivedKBytesPerSec" : 4.3316438055144335,
+    "sentKBytesPerSec" : 0.6999541234887737
+  }
+}

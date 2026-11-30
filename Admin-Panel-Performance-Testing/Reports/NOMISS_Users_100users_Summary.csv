@@ -1,0 +1,7 @@
+
+
+Run 1 – 100-Request Test with  1 Failed Request
+
+Label            Samples  Average   Min  Max   Std.Dev    Error %    Throughput   Received KB/sec   Sent KB/sec    Avg. Bytes
+Get_Users_List     100      135     113  203   19.47      1.00%       1.0/sec        7.09              1.14           7196.1
+TOTAL              100      135     113  203   19.47      1.00%       1.0/sec        7.09              1.14           7196.1

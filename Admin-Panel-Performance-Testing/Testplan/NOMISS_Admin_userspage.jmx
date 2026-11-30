@@ -60,7 +60,7 @@
           <collectionProp name="Arguments.arguments">
             <elementProp name="ACCESS_TOKEN" elementType="Argument">
               <stringProp name="Argument.name">ACCESS_TOKEN</stringProp>
-              <stringProp name="Argument.value"></stringProp>
+              <stringProp name="Argument.value">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjNDBkZWRkYi03ODJmLTQ1YTYtOWRjNi1mYmMwNmU0NGUwZWEiLCJlbWFpbCI6ImFkbWluQG5vbWlzcy5jb20iLCJyb2xlcyI6WyJhZG1pbiIsInN1cGVyYWRtaW4iXSwicGVybWlzc2lvbnMiOlsibG9jYWxpemF0aW9uOm1hbmFnZSIsInVzZXJzOnJlYWQiLCJ1c2VyczpibG9jayIsInN1YnNjcmlwdGlvbnM6cmVhZCIsInN1YnNjcmlwdGlvbnM6YWRtaW4iLCJoaWdobGlnaHRzOnJlYWQiLCJoaWdobGlnaHRzOmVkaXQiLCJicm9rZW4tbGlua3M6cmVhZCIsImJyb2tlbi1saW5rczpyZXNvbHZlIiwiZGlnZXN0czptb25pdG9yIiwicGxhdGZvcm1zOnJlYWQiLCJwbGF0Zm9ybXM6YWRtaW4iLCJyb2xlczpyZWFkIiwicm9sZXM6YWRtaW4iLCJzZXR0aW5nczpyZWFkIiwic2V0dGluZ3M6YWRtaW4iLCJhbGVydHM6cmVhZCIsImFsZXJ0czphZG1pbiIsInVzZXJzOmFkbWluIiwibm90aWZpY2F0aW9uczphZG1pbiIsImluZ2VzdDphZG1pbiIsImNvbnRlbnQtaGVhbHRoOnJlYWQiLCJzeW5jLXRlYW1zOmFkbWluIiwic3luYy1tYXRjaGVzOmFkbWluIiwic3luYy1vdHQtaGlnaGxpZ2h0czphZG1pbiIsInN5bmMteW91dHViZS1oaWdobGlnaHRzOmFkbWluIl0sInRva2VuVmVyc2lvbiI6NDQsImlhdCI6MTc5NjAxNjUzNywiZXhwIjoxNzk2MDE3NDM3fQ.EvIMCVQZRnc9BtmZMXVOcEaSPyIQMPuiYXXm3bDn5EM</stringProp>
               <stringProp name="Argument.metadata">=</stringProp>
             </elementProp>
           </collectionProp>

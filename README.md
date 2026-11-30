@@ -61,6 +61,15 @@ Loop Count
 
 Step 4: Execute the test
 Click the Start button (green play icon).
+
+Note:Authentication Configuration
+The JMeter test plan uses an access token to authenticate requests to the NOMISS Admin Users API.
+- The ACCESS_TOKEN variable is maintained in the JMeter Test Plan under User Defined Variables.
+- The actual access token is intentionally not stored in the GitHub repository for security reasons.
+- Before execution, provide a valid access token in the ACCESS_TOKEN variable.
+- The access token expires after 900 seconds (15 minutes). Generate a fresh token when required.
+- Ensure that actual access tokens and other credentials are never committed to GitHub.
+
 Step 5: View the results
 Use the configured listeners, such as Summary Report and View Results Tree, to analyse the execution.
 
